@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c1igtpd3pgyjm"]
+
+[ext_resource type="PackedScene" uid="uid://3lcqpw5tvcbu" path="res://Block.tscn" id="1_b4x2m"]
+[ext_resource type="PackedScene" uid="uid://clo4uje2j77wm" path="res://ground.tscn" id="2_lcnxg"]
+
+[node name="Node2D" type="Node2D" unique_id=2043485234]
+
+[node name="RigidBody2D" parent="." unique_id=1973103077 instance=ExtResource("1_b4x2m")]
+position = Vector2(829, 548)
+
+[node name="RigidBody2D2" parent="." unique_id=1065276258 instance=ExtResource("1_b4x2m")]
+position = Vector2(829, 490)
+
+[node name="RigidBody2D3" parent="." unique_id=775932816 instance=ExtResource("1_b4x2m")]
+position = Vector2(829, 432)
+
+[node name="RigidBody2D4" parent="." unique_id=2100307384 instance=ExtResource("1_b4x2m")]
+position = Vector2(829, 374)
+
+[node name="RigidBody2D5" parent="." unique_id=1059672217 instance=ExtResource("1_b4x2m")]
+position = Vector2(829, 316)
+
+[node name="RigidBody2D6" parent="." unique_id=1166330651 instance=ExtResource("1_b4x2m")]
+position = Vector2(829, 257)
+
+[node name="RigidBody2D7" parent="." unique_id=50739341 instance=ExtResource("1_b4x2m")]
+position = Vector2(829, 199)
+
+[node name="RigidBody2D8" parent="." unique_id=607528664 instance=ExtResource("1_b4x2m")]
+position = Vector2(829, 139)
+
+[node name="Ground" parent="." unique_id=1214258988 instance=ExtResource("2_lcnxg")]

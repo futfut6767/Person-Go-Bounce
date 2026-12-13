@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cotjib53twq60"]
+
+[ext_resource type="PackedScene" uid="uid://pn1donjl120a" path="res://players.tscn" id="2_lquwl"]
+[ext_resource type="PackedScene" uid="uid://clo4uje2j77wm" path="res://ground.tscn" id="3_7mycd"]
+[ext_resource type="PackedScene" uid="uid://bj70yvt7iqeo0" path="res://finish.tscn" id="4_272bh"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wvhbo"]
+
+[node name="Main" type="Node2D" unique_id=238782540]
+
+[node name="Players" parent="." unique_id=1445033600 instance=ExtResource("2_lquwl")]
+position = Vector2(-822, 122)
+scale = Vector2(2.7599993, 2.72)
+collision_layer = 2
+collision_mask = 15
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Players" unique_id=1153004502]
+shape = SubResource("CapsuleShape2D_wvhbo")
+
+[node name="Ground" parent="." unique_id=1214258988 instance=ExtResource("3_7mycd")]
+position = Vector2(-7, 323)
+scale = Vector2(10.09782, 3.044975)
+collision_mask = 14
+
+[node name="Finish" parent="." unique_id=1003948215 instance=ExtResource("4_272bh")]
+position = Vector2(1310, 34.000008)
+scale = Vector2(2.4, 2.5600007)
+collision_layer = 8
+collision_mask = 15

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://otfc8xi17nif"]
+
+[ext_resource type="Texture2D" uid="uid://dtpxojuj12d42" path="res://assets/crate.svg" id="1_uep05"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+
+[node name="Crate" type="RigidBody2D" unique_id=708866776]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1591798418]
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=863089362]
+texture = ExtResource("1_uep05")

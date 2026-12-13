@@ -12,4 +12,12 @@ The one thing that must feel great:
 2. Play
 3. Results
 
+## Cast
+- Players: RigidBody2D
+- Fall Zone: StaticBody2D
+- Finish: Area2D
+- Floating Platform: StaticBody2D
+- Items: RigidBody2D
+- Moving Plank: StaticBody2D
+Build today: Players, Ground, Finish
 Mockup: mockup.jpg

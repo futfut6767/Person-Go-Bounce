@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://pn1donjl120a"]
+
+[ext_resource type="Texture2D" uid="uid://b7a76knhdct8n" path="res://assets/players.svg" id="1_n4luv"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ifow5"]
+
+[node name="Players" type="RigidBody2D" unique_id=1445033600]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1192038505]
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=128758803]
+texture = ExtResource("1_n4luv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1401797781]
+shape = SubResource("CapsuleShape2D_ifow5")

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://3lcqpw5tvcbu"]
+
+[ext_resource type="Texture2D" uid="uid://dtpxojuj12d42" path="res://assets/crate.svg" id="1_2wby2"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_egk0h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
+size = Vector2(60, 57)
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1973103077]
+mass = 1000.0
+physics_material_override = SubResource("PhysicsMaterial_egk0h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1816004617]
+position = Vector2(-1, -0.5)
+shape = SubResource("RectangleShape2D_wvhbo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1565764305]
+texture = ExtResource("1_2wby2")

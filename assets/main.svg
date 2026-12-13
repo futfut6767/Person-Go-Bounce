@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <!-- Level layout: transparent background, platforms only -->
+  <!-- start platform -->
+  <rect x="60" y="520" width="360" height="120" fill="#bfb5a6" stroke="#1f2937" stroke-width="3"/>
+  <rect x="60" y="520" width="360" height="8" fill="#7fb069"/>
+  <!-- small floating platform -->
+  <rect x="320" y="360" width="150" height="30" fill="#bfb5a6" stroke="#1f2937" stroke-width="3"/>
+  <rect x="320" y="360" width="150" height="6" fill="#7fb069"/>
+  <!-- moving plank -->
+  <rect x="420" y="548" width="112" height="14" fill="#9a6a3e" stroke="#1f2937" stroke-width="2.5" transform="rotate(-10 476 555)"/>
+  <!-- middle floating platform -->
+  <rect x="520" y="470" width="240" height="50" fill="#bfb5a6" stroke="#1f2937" stroke-width="3"/>
+  <rect x="520" y="470" width="240" height="7" fill="#7fb069"/>
+  <!-- finish platform -->
+  <rect x="860" y="400" width="360" height="240" fill="#bfb5a6" stroke="#1f2937" stroke-width="3"/>
+  <rect x="860" y="400" width="360" height="8" fill="#7fb069"/>
+  <!-- fall zone water -->
+  <rect x="0" y="640" width="1280" height="80" fill="#4a7fc4"/>
+  <path d="M0 642 q16 -8 32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0 t32 0" fill="none" stroke="#cfe3f5" stroke-width="2"/>
+</svg>
