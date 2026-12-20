@@ -1,19 +1,7 @@
 [gd_scene format=3 uid="uid://clo4uje2j77wm"]
 
-[ext_resource type="Texture2D" uid="uid://bvtw4682o2p7r" path="res://assets/ground.svg" id="1_yh8r4"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
-size = Vector2(179.6875, 32.547215)
+[ext_resource type="Script" path="res://platform.gd" id="1_plat"]
 
 [node name="Ground" type="StaticBody2D" unique_id=1214258988]
-scale = Vector2(6.4, 2.1200006)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=636546977]
-position = Vector2(90.15625, 286.5566)
-scale = Vector2(1, 1.0000004)
-shape = SubResource("RectangleShape2D_wvhbo")
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=906185013]
-position = Vector2(90.234375, 287.73578)
-scale = Vector2(0.70251465, 0.5424894)
-texture = ExtResource("1_yh8r4")
+collision_mask = 0
+script = ExtResource("1_plat")

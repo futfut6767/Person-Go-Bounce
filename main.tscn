@@ -1,29 +1,221 @@
 [gd_scene format=3 uid="uid://cotjib53twq60"]
 
+[ext_resource type="Script" uid="uid://cgcrh6netrtv7" path="res://main.gd" id="1_main"]
 [ext_resource type="PackedScene" uid="uid://pn1donjl120a" path="res://players.tscn" id="2_lquwl"]
 [ext_resource type="PackedScene" uid="uid://clo4uje2j77wm" path="res://ground.tscn" id="3_7mycd"]
 [ext_resource type="PackedScene" uid="uid://bj70yvt7iqeo0" path="res://finish.tscn" id="4_272bh"]
+[ext_resource type="PackedScene" uid="uid://otfc8xi17nif" path="res://crate.tscn" id="5_crate"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wvhbo"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fall"]
+size = Vector2(6000, 60)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(1, 1, 1, 0.95)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.12, 0.16, 0.22, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="LabelSettings" id="LabelSettings_caption"]
+font_size = 14
+font_color = Color(0.42, 0.45, 0.5, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_body"]
+font_size = 18
+font_color = Color(0.12, 0.16, 0.22, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_value"]
+font_size = 32
+font_color = Color(0.12, 0.16, 0.22, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_message"]
+font_size = 52
+outline_size = 14
+outline_color = Color(0.12, 0.16, 0.22, 1)
 
 [node name="Main" type="Node2D" unique_id=238782540]
+script = ExtResource("1_main")
 
-[node name="Players" parent="." unique_id=1445033600 instance=ExtResource("2_lquwl")]
-position = Vector2(-822, 122)
-scale = Vector2(2.7599993, 2.72)
-collision_layer = 2
-collision_mask = 15
+[node name="Mountains" type="Polygon2D" parent="." unique_id=411902735]
+color = Color(0.69, 0.79, 0.85, 1)
+polygon = PackedVector2Array(-400, 660, -400, 560, 180, 430, 430, 560, 700, 320, 1010, 500, 1280, 520, 1680, 600, 1680, 660)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Players" unique_id=1153004502]
-shape = SubResource("CapsuleShape2D_wvhbo")
+[node name="StartPlatform" parent="." unique_id=1214258988 instance=ExtResource("3_7mycd")]
+position = Vector2(60, 520)
+size = Vector2(360, 200)
 
-[node name="Ground" parent="." unique_id=1214258988 instance=ExtResource("3_7mycd")]
-position = Vector2(-7, 323)
-scale = Vector2(10.09782, 3.044975)
-collision_mask = 14
+[node name="FloatingPlatform" parent="." unique_id=730118405 instance=ExtResource("3_7mycd")]
+position = Vector2(320, 360)
+size = Vector2(150, 30)
+
+[node name="Plank" parent="." unique_id=1590427713 instance=ExtResource("3_7mycd")]
+position = Vector2(408, 520)
+rotation = -0.394791
+size = Vector2(130, 14)
+fill_color = Color(0.604, 0.416, 0.243, 1)
+top_color = Color(0, 0, 0, 0)
+
+[node name="MiddlePlatform" parent="." unique_id=288390551 instance=ExtResource("3_7mycd")]
+position = Vector2(520, 470)
+size = Vector2(240, 50)
+
+[node name="FinishPlatform" parent="." unique_id=957641118 instance=ExtResource("3_7mycd")]
+position = Vector2(860, 400)
+size = Vector2(360, 320)
 
 [node name="Finish" parent="." unique_id=1003948215 instance=ExtResource("4_272bh")]
-position = Vector2(1310, 34.000008)
-scale = Vector2(2.4, 2.5600007)
+position = Vector2(1160, 400)
+
+[node name="Crate" parent="." unique_id=1777215660 instance=ExtResource("5_crate")]
+position = Vector2(385, 495)
+
+[node name="Crate2" parent="." unique_id=164928307 instance=ExtResource("5_crate")]
+position = Vector2(725, 445)
+
+[node name="Crate3" parent="." unique_id=2029458122 instance=ExtResource("5_crate")]
+position = Vector2(960, 375)
+
+[node name="Player" parent="." unique_id=1445033600 instance=ExtResource("2_lquwl")]
+position = Vector2(120, 482)
+
+[node name="Zed" parent="." unique_id=1324705519 instance=ExtResource("2_lquwl")]
+position = Vector2(210, 482)
+is_local_player = false
+display_name = "Zed"
+color = Color(0.878, 0.337, 0.478, 1)
+
+[node name="Bob" parent="." unique_id=673920114 instance=ExtResource("2_lquwl")]
+position = Vector2(295, 482)
+is_local_player = false
+display_name = "Bob"
+color = Color(0.31, 0.608, 0.91, 1)
+
+[node name="Mia" parent="." unique_id=1856623347 instance=ExtResource("2_lquwl")]
+position = Vector2(395, 322)
+is_local_player = false
+display_name = "Mia"
+color = Color(0.639, 0.373, 0.839, 1)
+
+[node name="Kai" parent="." unique_id=1067347766 instance=ExtResource("2_lquwl")]
+position = Vector2(630, 432)
+is_local_player = false
+display_name = "Kai"
+color = Color(0.357, 0.749, 0.42, 1)
+
+[node name="Water" type="Node2D" parent="." unique_id=1503399151]
+z_index = 1
+
+[node name="Fill" type="ColorRect" parent="Water" unique_id=1395770424]
+offset_left = -400.0
+offset_top = 640.0
+offset_right = 1680.0
+offset_bottom = 1140.0
+mouse_filter = 2
+color = Color(0.29, 0.498, 0.769, 1)
+
+[node name="Foam" type="ColorRect" parent="Water" unique_id=592771034]
+offset_left = -400.0
+offset_top = 640.0
+offset_right = 1680.0
+offset_bottom = 645.0
+mouse_filter = 2
+color = Color(0.81, 0.89, 0.96, 1)
+
+[node name="FallZone" type="Area2D" parent="." unique_id=1926640321]
+position = Vector2(640, 700)
 collision_layer = 8
-collision_mask = 15
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FallZone" unique_id=1166101839]
+shape = SubResource("RectangleShape2D_fall")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1716962338]
+
+[node name="RoundPanel" type="PanelContainer" parent="HUD" unique_id=99287410]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 16.0
+offset_bottom = 16.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="VBox" type="VBoxContainer" parent="HUD/RoundPanel" unique_id=1418020653]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Round" type="Label" parent="HUD/RoundPanel/VBox" unique_id=1904532861]
+layout_mode = 2
+text = "ROUND 1 · BOUNCE BAY"
+label_settings = SubResource("LabelSettings_caption")
+
+[node name="Goal" type="Label" parent="HUD/RoundPanel/VBox" unique_id=344271956]
+layout_mode = 2
+text = "Reach the flag first!"
+label_settings = SubResource("LabelSettings_body")
+
+[node name="TimePanel" type="PanelContainer" parent="HUD" unique_id=1260455717]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -80.0
+offset_top = 16.0
+offset_right = 80.0
+offset_bottom = 16.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="VBox" type="VBoxContainer" parent="HUD/TimePanel" unique_id=1612007843]
+layout_mode = 2
+theme_override_constants/separation = -4
+
+[node name="Caption" type="Label" parent="HUD/TimePanel/VBox" unique_id=1981316554]
+layout_mode = 2
+text = "TIME"
+label_settings = SubResource("LabelSettings_caption")
+horizontal_alignment = 1
+
+[node name="Time" type="Label" parent="HUD/TimePanel/VBox" unique_id=497853361]
+layout_mode = 2
+text = "00:00"
+label_settings = SubResource("LabelSettings_value")
+horizontal_alignment = 1
+
+[node name="ControlsPanel" type="PanelContainer" parent="HUD" unique_id=880219633]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = -16.0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Controls" type="Label" parent="HUD/ControlsPanel" unique_id=1373188208]
+layout_mode = 2
+text = "WASD  move     Space  jump     Hold left-click  grab, release to throw"
+label_settings = SubResource("LabelSettings_body")
+
+[node name="Label" type="Label" parent="HUD" unique_id=1049411302]
+anchors_preset = -1
+anchor_top = 0.3
+anchor_right = 1.0
+anchor_bottom = 0.3
+offset_top = -40.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_message")
+horizontal_alignment = 1
+vertical_alignment = 1

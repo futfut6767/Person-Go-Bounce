@@ -2,9 +2,17 @@
 
 [ext_resource type="Texture2D" uid="uid://dd40g3jwgeicp" path="res://assets/finish.svg" id="1_yp4eo"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_flag"]
+size = Vector2(48, 150)
+
 [node name="Finish" type="Area2D" unique_id=1003948215]
+collision_layer = 8
+collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=772707794]
+position = Vector2(0, -75)
+shape = SubResource("RectangleShape2D_flag")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=305813647]
+position = Vector2(35, -78)
 texture = ExtResource("1_yp4eo")
